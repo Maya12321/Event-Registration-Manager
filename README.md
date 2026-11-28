@@ -6,12 +6,12 @@ The **Event Registration Manager** is a console-based application that helps org
 
 ## Features
 
-- Adding events with unique IDs, names, and positive capacities.
-- Registering participants by ID while rejecting duplicate signups for the same event.
-- Cancelling registrations for confirmed or waiting participants.
-- Managing waiting lists in first-in, first-out order and promoting the next person when a confirmed seat opens.
-- Displaying all events with confirmed names, waiting names, free seats, and fill percentage, as well as searching for a participant's confirmed and waiting events.
-- Saving and loading event and participant data.
+- **Adding events** with unique IDs, names, and positive capacities.
+- **Registering participants** by ID while rejecting duplicate signups for the same event.
+- **Cancelling registrations** for confirmed or waiting participants.
+- **Managing waiting lists** in first-in, first-out order and promoting the next person when a confirmed seat opens.
+- **Displaying all events** with confirmed names, waiting names, free seats, and fill percentage, as well as searching for a participant's confirmed and waiting events.
+- **Saving and loading** event and participant data.
 
 ## Technologies Used
 
