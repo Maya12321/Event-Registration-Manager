@@ -60,7 +60,7 @@ Application data is persisted in `data.json`, which stores:
 
 Testing was performed manually through the console menu across normal workflows, boundary/exact-limit conditions, invalid inputs, empty states, and file errors (missing or corrupted JSON). During Save/Load testing, a bug in `load_data()` (`AttributeError` caused by a loop variable shadowing the `event` module) was discovered, fixed, and retested until all cases passed.
 
-The detailed test record containing all individual test cases, inputs, expected/actual results, and defect notes is available in [`test_record.md`](test_record.md).
+The detailed test record containing all individual test cases, inputs, expected/actual results, and defect notes is available in [`tests/test_record.md`](tests/test_record.md).
 
 ## Team Members and Contributions
 
