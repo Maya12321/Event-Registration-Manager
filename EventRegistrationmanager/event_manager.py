@@ -2,8 +2,7 @@ import event
 import json
 
 class EventManager:
-    """Manages events, participant records, display output, and JSON persistence."""
-
+    #Manages events, participant records, display output, and JSON persistence.
     def __init__(self):
         self.events = {} # Map event_id -> Event instance
         self.participants = {} # Map participant_id -> participant name
