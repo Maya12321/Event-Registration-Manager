@@ -58,7 +58,9 @@ Application data is persisted in `data.json`, which stores:
 
 ## Testing
 
-The program was tested manually through the console menu across normal workflows and edge cases, including adding events (valid, duplicate ID, and zero/negative or non-numeric capacity), registering participants (confirmed seats, waiting list overflow, duplicate signups, and non-existent events), cancelling confirmed vs. waiting participants, displaying event summaries, searching participants, and saving/loading data. The test record is included in the project documentation and repository.
+Testing was performed manually through the console menu across normal workflows, boundary/exact-limit conditions, invalid inputs, empty states, and file errors (missing or corrupted JSON). During Save/Load testing, a bug in `load_data()` (`AttributeError` caused by a loop variable shadowing the `event` module) was discovered, fixed, and retested until all cases passed.
+
+The detailed test record containing all individual test cases, inputs, expected/actual results, and defect notes is available in [`test_record.md`](test_record.md).
 
 ## Team Members and Contributions
 
